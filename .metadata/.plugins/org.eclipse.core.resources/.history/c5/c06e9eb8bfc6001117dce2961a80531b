@@ -1,0 +1,23 @@
+package basics;
+
+import java
+import java.util.Scanner;,util.Scanner;
+public class scannerdemo {
+   
+	
+	public static void main(String[] args) {
+		
+		Scanner s = new Scanner(System.in);
+		
+		System.out.println("Please enter your name:");
+		String name = n.nextline();
+		
+		System.out.println("Please enter your subject:");
+		String subject = s.nextLine();
+		
+		System.out.println("You have entered:"+name);
+		System.out.println("You have chosen your subject:");
+
+	}
+
+}

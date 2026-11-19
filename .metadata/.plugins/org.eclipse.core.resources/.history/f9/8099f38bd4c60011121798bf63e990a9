@@ -1,0 +1,15 @@
+package basics;
+
+import java.util.Scanner;
+public class studentreg {
+
+	public static void main(String[] args) {
+		
+	Scanner Sc = new scanner(System.in);
+	
+	System.out.println("Please enter the Student ID:"+);
+	int  ID = s.nextInt();
+
+	}
+
+}

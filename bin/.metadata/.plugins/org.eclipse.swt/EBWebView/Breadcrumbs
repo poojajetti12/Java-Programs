@@ -1,0 +1,77 @@
+0:48:16 Microsoft.Shutdown.TabStripModel.CloseAllTabs
+0:48:16 Microsoft.Shutdown.TabStripModel.CloseTabs
+0:48:16 Microsoft.Shutdown.TabStripModel.CloseTabs_EdgeBeforeClosingAllTabs
+0:48:16 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl
+0:48:16 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_TabClosable
+0:48:16 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosingAll
+0:48:16 Microsoft.Shutdown.TabStripModel.CloseWebContentses
+0:48:16 Microsoft.Shutdown.TabStripModel.CloseWebContentses_FastShutdown
+0:48:16 Tab12 RenderProcessGone
+0:48:16 Microsoft.UnloadController.ClearUnloadState
+0:48:16 Microsoft.Shutdown.TabStripModel.RunUnloadListenerBeforeClosing_false
+0:48:16 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosedAll
+0:48:16 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
+0:48:16 Microsoft.UnloadController.ClearUnloadState
+0:48:16 Browser12 Close Tab12 at 0
+0:48:16 Tab12 WebContentsDestroyed
+0:48:16 Microsoft.Shutdown.OnWindowClosing
+0:48:16 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+0:48:16 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+0:48:16 Microsoft.Shutdown.OnWindowClosing_MaybeClearBrowsingDataOnExit
+0:48:16 Microsoft.Shutdown.OnWindowClosing_ClearBrowsingDataOnExitNotInProgress
+0:48:16 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+0:48:16 Widget Closed: WebView2MinimalFrame
+0:48:16 Microsoft.UnloadController.TabStripEmpty
+0:48:16 Widget Closed: WebView2MinimalFrame
+0:48:16 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+0:48:16 Microsoft.Shutdown.OnWindowClosing
+0:48:16 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
+0:48:16 Microsoft.Browser_Removed
+0:48:16 Widget Closed: WebView2MinimalFrame
+1:11:42 Microsoft.BrowserList.AddBrowser
+1:11:42 Browser13 Insert active Tab13 at 0
+1:11:42 Tab13 StartNav106 #auto_toplevel
+1:11:42 Tab13 StartNav107 #typed
+1:11:42 Tab13 FinishNav106
+1:11:42 Tab13 PageLoad
+1:11:42 Tab13 FinishNav107
+1:11:42 Tab13 PageLoad
+1:11:42 Tab13 StartNav108 #typed
+1:11:42 Tab13 FinishNav108
+1:11:42 Tab13 PageLoad
+1:12:01 Microsoft.Shutdown.OnWindowClosing
+1:12:01 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+1:12:01 Microsoft.UnloadController.HasCompletedUnloadProcessing_False
+1:12:01 Microsoft.Shutdown.TabStripModel.CloseAllTabs
+1:12:01 Microsoft.Shutdown.TabStripModel.CloseTabs
+1:12:01 Microsoft.Shutdown.TabStripModel.CloseTabs_EdgeBeforeClosingAllTabs
+1:12:01 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl
+1:12:01 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_TabClosable
+1:12:01 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosingAll
+1:12:01 Microsoft.Shutdown.TabStripModel.CloseWebContentses
+1:12:01 Microsoft.Shutdown.TabStripModel.CloseWebContentses_FastShutdown
+1:12:01 Tab13 RenderProcessGone
+1:12:01 Microsoft.UnloadController.ClearUnloadState
+1:12:01 Microsoft.Shutdown.TabStripModel.RunUnloadListenerBeforeClosing_false
+1:12:01 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosedAll
+1:12:01 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
+1:12:01 Microsoft.UnloadController.ClearUnloadState
+1:12:01 Browser13 Close Tab13 at 0
+1:12:01 Tab13 WebContentsDestroyed
+1:12:01 Microsoft.Shutdown.OnWindowClosing
+1:12:01 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+1:12:01 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+1:12:01 Microsoft.Shutdown.OnWindowClosing_MaybeClearBrowsingDataOnExit
+1:12:01 Microsoft.Shutdown.OnWindowClosing_ClearBrowsingDataOnExitNotInProgress
+1:12:01 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+1:12:01 Widget Closed: WebView2MinimalFrame
+1:12:01 Microsoft.UnloadController.TabStripEmpty
+1:12:01 Widget Closed: WebView2MinimalFrame
+1:12:01 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+1:12:01 Microsoft.Shutdown.OnWindowClosing
+1:12:01 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
+1:12:01 Microsoft.Browser_Removed
+1:12:01 Widget Closed: WebView2MinimalFrame
+1:13:16 Tab8 StartNav109 #typed
+1:13:16 Tab8 FinishNav109
+1:13:16 Tab8 PageLoad

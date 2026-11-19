@@ -1,0 +1,11 @@
+package basics;
+
+public class studentreg {
+
+	public static void main(String[] args) {
+		
+	Scanner s = new scanner(System.in);
+
+	}
+
+}

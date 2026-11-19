@@ -1,0 +1,31 @@
+package basics;
+
+import java.util.Scanner;
+public class studentreg {
+
+	public static void main(String[] args) {
+		
+	Scanner Sc = new Scanner(System.in);
+	
+	System.out.println("Please enter the Student ID:");
+	int  ID = Sc.nextInt();
+	
+	System.out.println("Please enter the student name:");
+	String name = Sc.nextLine();
+	
+	System.out.println("Please enter the student age:");
+	int age = Sc. nextInt();
+	
+	System.out.println("Please the enter coursename:");
+	String coursename = Sc.nextLine();
+	
+	System.out.println("Please enter the coursefees:");
+	float coursefees = Sc.nextFloat();
+	
+	System.out.println("Please enter the city:");
+	String city = Sc.nextLine();
+	
+	}
+
+
+}
