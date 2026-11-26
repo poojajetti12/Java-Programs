@@ -5,7 +5,7 @@ public class FoodDelivery {
 	String fooditem;
 	String location;
 	public FoodDelivery() {
-		this(1001,"paradise","chicken_biryani","hyd");	
+		this(101,"paradise","chicken_biryani","hyd");	
 	}
 
 	public FoodDelivery(int oid,String restaurant,String fooditem,String location) {

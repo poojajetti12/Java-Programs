@@ -84,7 +84,6 @@ public class practicequestions {
 //		for(int i=1;i<=n;i++) {
 //			if(n%i==1) {
 //				count++;
-//				
 //			}
 //		}
 //		if(count==2) {

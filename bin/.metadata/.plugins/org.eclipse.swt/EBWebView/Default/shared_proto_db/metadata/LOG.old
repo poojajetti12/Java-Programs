@@ -1,3 +1,2 @@
-2026/11/09-09:49:27.783 28c4 Reusing MANIFEST C:\Users\pooja\eclipse-workspace\corejavatraining\src\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db\metadata/MANIFEST-000001
-2026/11/09-09:49:27.783 28c4 Recovering log #3
-2026/11/09-09:49:27.784 28c4 Reusing old log C:\Users\pooja\eclipse-workspace\corejavatraining\src\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db\metadata/000003.log 
+2026/11/19-17:16:38.590 4394 Creating DB C:\Users\pooja\eclipse-workspace\corejavatraining\src\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db\metadata since it was missing.
+2026/11/19-17:16:38.607 4394 Reusing MANIFEST C:\Users\pooja\eclipse-workspace\corejavatraining\src\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db\metadata/MANIFEST-000001

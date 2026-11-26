@@ -1,3 +1,2 @@
-2026/11/09-09:49:27.750 5b78 Reusing MANIFEST C:\Users\pooja\eclipse-workspace\corejavatraining\src\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Sync Data\LevelDB/MANIFEST-000001
-2026/11/09-09:49:27.751 5b78 Recovering log #3
-2026/11/09-09:49:27.752 5b78 Reusing old log C:\Users\pooja\eclipse-workspace\corejavatraining\src\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Sync Data\LevelDB/000003.log 
+2026/11/19-17:16:38.560 62cc Creating DB C:\Users\pooja\eclipse-workspace\corejavatraining\src\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Sync Data\LevelDB since it was missing.
+2026/11/19-17:16:38.586 62cc Reusing MANIFEST C:\Users\pooja\eclipse-workspace\corejavatraining\src\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Sync Data\LevelDB/MANIFEST-000001

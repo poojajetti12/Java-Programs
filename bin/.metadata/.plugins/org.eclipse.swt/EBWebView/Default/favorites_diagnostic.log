@@ -1,56 +1,18 @@
-2026-11-08 13:02:50.391: [INFO] CurrentProfilePath: C:\Users\pooja\eclipse-workspace\corejavatraining\src\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
-2026-11-08 13:02:50.391: [INFO] Profiles total count: 1
-2026-11-08 13:02:50.391: [INFO] Profile: name=Profile 1 path=C:\Users\pooja\eclipse-workspace\corejavatraining\src\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
-2026-11-08 13:02:50.391: [INFO] LastUsedProfileDir: C:\Users\pooja\eclipse-workspace\corejavatraining\src\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
-2026-11-08 13:02:50.391: [INFO] OnDoneLoading sync enabled: 0
-2026-11-08 13:02:50.391: [INFO] BookmarkModelLoaded, ids_reassigned: 0
-2026-11-08 13:02:50.391: [INFO] BookmarksLoadDropped droppedNodes=0
-2026-11-08 13:02:50.391: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
-2026-11-08 13:02:59.625: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
-2026-11-08 13:03:00.270: [INFO] CurrentProfilePath: C:\Users\pooja\eclipse-workspace\corejavatraining\src\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
-2026-11-08 13:03:00.270: [INFO] Profiles total count: 1
-2026-11-08 13:03:00.270: [INFO] Profile: name=Profile 1 path=C:\Users\pooja\eclipse-workspace\corejavatraining\src\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-08T13:02:55.341Z
-2026-11-08 13:03:00.270: [INFO] LastUsedProfileDir: C:\Users\pooja\eclipse-workspace\corejavatraining\src\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
-2026-11-08 13:03:00.270: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\pooja\eclipse-workspace\corejavatraining\src\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-08T13:02:55.341Z
-2026-11-08 13:03:00.270: [INFO] OnDoneLoading sync enabled: 0
-2026-11-08 13:03:00.270: [INFO] BookmarkModelLoaded, ids_reassigned: 0
-2026-11-08 13:03:00.270: [INFO] BookmarksLoadDropped droppedNodes=0
-2026-11-08 13:03:00.270: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
-2026-11-09 03:32:24.279: [INFO] CurrentProfilePath: C:\Users\pooja\eclipse-workspace\corejavatraining\src\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
-2026-11-09 03:32:24.280: [INFO] Profiles total count: 1
-2026-11-09 03:32:24.280: [INFO] Profile: name=Profile 1 path=C:\Users\pooja\eclipse-workspace\corejavatraining\src\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-08T13:05:33.915Z
-2026-11-09 03:32:24.280: [INFO] LastUsedProfileDir: C:\Users\pooja\eclipse-workspace\corejavatraining\src\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
-2026-11-09 03:32:24.280: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\pooja\eclipse-workspace\corejavatraining\src\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-08T13:05:33.915Z
-2026-11-09 03:32:24.280: [INFO] OnDoneLoading sync enabled: 0
-2026-11-09 03:32:24.280: [INFO] BookmarkModelLoaded, ids_reassigned: 0
-2026-11-09 03:32:24.280: [INFO] BookmarksLoadDropped droppedNodes=0
-2026-11-09 03:32:24.280: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
-2026-11-09 03:40:19.234: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
-2026-11-09 03:56:01.491: [INFO] CurrentProfilePath: C:\Users\pooja\eclipse-workspace\corejavatraining\src\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
-2026-11-09 03:56:01.491: [INFO] Profiles total count: 1
-2026-11-09 03:56:01.491: [INFO] Profile: name=Profile 1 path=C:\Users\pooja\eclipse-workspace\corejavatraining\src\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-09T03:34:26.593Z
-2026-11-09 03:56:01.491: [INFO] LastUsedProfileDir: C:\Users\pooja\eclipse-workspace\corejavatraining\src\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
-2026-11-09 03:56:01.491: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\pooja\eclipse-workspace\corejavatraining\src\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-09T03:34:26.593Z
-2026-11-09 03:56:01.491: [INFO] OnDoneLoading sync enabled: 0
-2026-11-09 03:56:01.491: [INFO] BookmarkModelLoaded, ids_reassigned: 0
-2026-11-09 03:56:01.491: [INFO] BookmarksLoadDropped droppedNodes=0
-2026-11-09 03:56:01.491: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
-2026-11-09 03:57:32.126: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
-2026-11-09 04:19:27.773: [INFO] CurrentProfilePath: C:\Users\pooja\eclipse-workspace\corejavatraining\src\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
-2026-11-09 04:19:27.773: [INFO] Profiles total count: 1
-2026-11-09 04:19:27.774: [INFO] Profile: name=Profile 1 path=C:\Users\pooja\eclipse-workspace\corejavatraining\src\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-09T03:57:30.550Z
-2026-11-09 04:19:27.774: [INFO] LastUsedProfileDir: C:\Users\pooja\eclipse-workspace\corejavatraining\src\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
-2026-11-09 04:19:27.774: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\pooja\eclipse-workspace\corejavatraining\src\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-09T03:57:30.550Z
-2026-11-09 04:19:27.774: [INFO] OnDoneLoading sync enabled: 0
-2026-11-09 04:19:27.774: [INFO] BookmarkModelLoaded, ids_reassigned: 0
-2026-11-09 04:19:27.774: [INFO] BookmarksLoadDropped droppedNodes=0
-2026-11-09 04:19:27.774: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
-2026-11-09 08:27:24.910: [INFO] CurrentProfilePath: C:\Users\pooja\eclipse-workspace\corejavatraining\src\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
-2026-11-09 08:27:24.910: [INFO] Profiles total count: 1
-2026-11-09 08:27:24.910: [INFO] Profile: name=Profile 1 path=C:\Users\pooja\eclipse-workspace\corejavatraining\src\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-09T03:57:30.550Z
-2026-11-09 08:27:24.910: [INFO] LastUsedProfileDir: C:\Users\pooja\eclipse-workspace\corejavatraining\src\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
-2026-11-09 08:27:24.910: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\pooja\eclipse-workspace\corejavatraining\src\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-09T03:57:30.550Z
-2026-11-09 08:27:24.910: [INFO] OnDoneLoading sync enabled: 0
-2026-11-09 08:27:24.910: [INFO] BookmarkModelLoaded, ids_reassigned: 0
-2026-11-09 08:27:24.910: [INFO] BookmarksLoadDropped droppedNodes=0
-2026-11-09 08:27:24.910: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-19 11:46:38.577: [INFO] CurrentProfilePath: C:\Users\pooja\eclipse-workspace\corejavatraining\src\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-19 11:46:38.577: [INFO] Profiles total count: 1
+2026-11-19 11:46:38.577: [INFO] Profile: name=Profile 1 path=C:\Users\pooja\eclipse-workspace\corejavatraining\src\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-11-19 11:46:38.577: [INFO] LastUsedProfileDir: C:\Users\pooja\eclipse-workspace\corejavatraining\src\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-19 11:46:38.577: [INFO] OnDoneLoading sync enabled: 0
+2026-11-19 11:46:38.577: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-19 11:46:38.577: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-19 11:46:38.577: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-19 11:46:49.521: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-19 11:46:50.370: [INFO] CurrentProfilePath: C:\Users\pooja\eclipse-workspace\corejavatraining\src\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-19 11:46:50.370: [INFO] Profiles total count: 1
+2026-11-19 11:46:50.370: [INFO] Profile: name=Profile 1 path=C:\Users\pooja\eclipse-workspace\corejavatraining\src\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-19T11:46:39.123Z
+2026-11-19 11:46:50.370: [INFO] LastUsedProfileDir: C:\Users\pooja\eclipse-workspace\corejavatraining\src\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-19 11:46:50.370: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\pooja\eclipse-workspace\corejavatraining\src\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-19T11:46:39.123Z
+2026-11-19 11:46:50.370: [INFO] OnDoneLoading sync enabled: 0
+2026-11-19 11:46:50.370: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-19 11:46:50.370: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-19 11:46:50.370: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1

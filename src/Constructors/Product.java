@@ -1,5 +1,4 @@
 package Constructors;
-
 public class Product {
 	
 		int pid;
