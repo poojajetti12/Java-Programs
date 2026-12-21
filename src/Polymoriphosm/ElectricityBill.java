@@ -1,5 +1,4 @@
 package Polymoriphosm;
-
 public class ElectricityBill {
 	int units;
 	double servicecharge;

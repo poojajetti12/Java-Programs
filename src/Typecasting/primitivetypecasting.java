@@ -1,4 +1,4 @@
-package typecasting;
+package Typecasting;
 
 public class primitivetypecasting {
 

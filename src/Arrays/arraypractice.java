@@ -1,8 +1,9 @@
 package Arrays;
 //import java.util.Arrays;
-public class arraypractice {
-
-	public static void main(String[] args) {
+import java.util.Scanner;
+//public class arraypractice {
+//
+//	public static void main(String[] args) {
 //		int[] arr = {10,20,30,70};
 //		System.out.println(arr.length)
 
@@ -148,38 +149,40 @@ public class arraypractice {
 //		System.out.println(secmax);
 		
 		//(OR)
-		int arr[]= {2,5,7,10,1};
-		int max=arr[0];
-		int secmax=arr[1];
-		
-		for(int i=1;i<arr.length;i++) {
-			if(arr[i]>max) {
-				secmax=max;
-				max=arr[i];
-			}
-			else if(arr[i]<max&&arr[i]>secmax)
-			{
-				secmax=arr[i];
-			}
-				
-			}
-			System.out.println(secmax);
-			
-				
-		}	
-}
+//		int arr[]= {2,5,7,10,1};
+//		int max=arr[0];
+//		int secmax=arr[1];
+//		
+//		for(int i=1;i<arr.length;i++) {
+//			if(arr[i]>max) {
+//				secmax=max;
+//				max=arr[i];
+//			}
+//			else if(arr[i]<max&&arr[i]>secmax)
+//			{
+//				secmax=arr[i];
+//			}
+//				
+//			}
+//			System.out.println(secmax);
+//			
+//				
+//		}	
+
 //First and last Element
-		Scanner in = new Scanner(System.in);
-		int n = in.nextInt();
-		int arr[]=new int[n];
-		for(int i=0;i<n;i++)
-		{
-			arr[i]=in.nextInt();
+//		Scanner sc = new Scanner(System.in);
+//		int n = sc.nextInt();
+//		int arr[]=new int[n];
+//		for(int i=0;i<n;i++)
+//		{
+//			arr[i]=sc.nextInt();
 //			if(i==0||i==n-1)
 //			{
 //				System.out.print(arr[i]+" ");
 //			}
-		}
+//		}
+//}
+//}
 //		int sum=0;
 //		for(int i=0;i<arr.length;i++)
 //		{

@@ -1,7 +1,5 @@
-package loops;
-
+package Loops;
 import java.util.Scanner;
-
 public class practicequestions {
 
 	public static void main(String[] args) {
