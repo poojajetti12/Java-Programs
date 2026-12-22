@@ -50,7 +50,7 @@ public class Student {
 	{
 		if(marks1<35 || marks2 < 35 || marks3 <35)
 		{
-   			\
+   	
 			throw new FailException("Student failed in one or more subjects!");
 		}
 		System.out.println("Result: Pass");

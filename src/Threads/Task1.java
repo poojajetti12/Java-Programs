@@ -1,5 +1,4 @@
-package Synchronization;
-
+package Threads;
 class Restaurant {
     boolean foodReady = false;
     synchronized void receiveOrder() {
@@ -55,7 +54,6 @@ class Chef extends Thread {
     }
 }
 public class Task1 {
-
     public static void main(String[] args) {
         Restaurant r = new Restaurant();
         Waiter w = new Waiter(r);
