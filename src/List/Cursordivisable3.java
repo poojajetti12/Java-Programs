@@ -23,7 +23,7 @@ public class Cursordivisable3 {
 		Iterator<Integer> it=list1.iterator();
 		while(it.hasNext()) {
 				//System.out.println(it.next());
-				if(it.next().remove(100)) {
+				//if(it.next().remove(100)) {
 					it.remove();
 					System.out.println(it.next());
 				}
@@ -31,4 +31,4 @@ public class Cursordivisable3 {
 
 	}
 
-}
+
