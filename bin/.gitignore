@@ -1,9 +1,4 @@
-/.metadata/
-/.project
-/Arrays/
-/ClassObjectex/
-/Constructorchaining/
-/Constructors/
+/controlfow/
 /ControlFlow/
 /CopyConstructor/
 /CustomException/
@@ -14,6 +9,7 @@
 /Interface1/
 /Interface2/
 /Interface3/
+/List/
 /Loops/
 /Methods/
 /Multthreadings/
@@ -21,6 +17,7 @@
 /OppConcept/
 /Patterns/
 /Polymoriphosm/
+/Set/
 /Stringpractice/
 /Strings/
 /Synchronization/
@@ -29,7 +26,5 @@
 /Typecasting/
 /WrapperClass/
 /com/
-/controlfow/
 /practicesession/
 /scannerclass/
-/List/

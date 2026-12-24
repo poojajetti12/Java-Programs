@@ -58,14 +58,14 @@ public class Task1 {
         Restaurant r = new Restaurant();
         Waiter w = new Waiter(r);
         Chef c = new Chef(r);
-        w.start();
+       
         try {
             Thread.sleep(1000);
         }
         catch (InterruptedException e) {
             System.out.println(e);
         }
-
+        w.start();
         c.start();
     }
 }
