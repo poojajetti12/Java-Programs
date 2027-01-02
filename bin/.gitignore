@@ -1,8 +1,11 @@
-/.metadata/
-/.project
+/AnonymousClass$1.class
+/AnonymousClass$2.class
+/AnonymousClass$3.class
+/AnonymousClass.class
 /Arrays/
 /Arraysss/
 /ClassObjectex/
+/Collection/
 /Constructorchaining/
 /Constructors/
 /ControlFlow/
@@ -11,12 +14,15 @@
 /CustomExceptionPractice/
 /Encapusulation/
 /FunctionRecursion/
+/FunctionalInterface/
 /HashMap/
 /HashMapLogical/
 /HashTable/
 /Inheritance/
+/InnerClass/
 /Interface1/
 /Interface2/
+/Java8features/
 /List/
 /Loops/
 /Methods/
@@ -24,6 +30,7 @@
 /Operators/
 /OppConcept/
 /Patterns/
+/Payment.class
 /Polymoriphosm/
 /Set/
 /Stringpractice/

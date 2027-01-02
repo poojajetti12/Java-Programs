@@ -31,7 +31,7 @@ public class Product implements Comparable<Product> {
         return price;
     }
 
-    // Sorting based on Product ID
+    // Sorting based on Product1 ID
     @Override
     public int compareTo(Product p) {
         return Integer.compare(this.productId, p.productId);

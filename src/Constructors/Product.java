@@ -25,8 +25,8 @@ public class Product {
 		}
 
 		public static void main(String[] args) {
-//			Product p1=new Product(101,"laptop",30000);
-//			Product p2=new Product(p1);
+//			Product1 p1=new Product1(101,"laptop",30000);
+//			Product1 p2=new Product1(p1);
 //			
 //			p1.display();
 //			p2.display();

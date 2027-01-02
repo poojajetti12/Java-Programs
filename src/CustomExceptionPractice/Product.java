@@ -26,7 +26,7 @@ class Inventory {
     Product[] products = new Product[5];
     int count = 0;
 
-    // Add Product
+    // Add Product1
     public void addProduct(Product p)
             throws InvalidProductException {
 
@@ -45,7 +45,7 @@ class Inventory {
 
             if (products[i].productId == p.productId) {
                 throw new InvalidProductException(
-                    "Duplicate Product ID!");
+                    "Duplicate Product1 ID!");
             }
         }
 
@@ -57,10 +57,10 @@ class Inventory {
         products[count] = p;
         count++;
 
-        System.out.println("Product Added Successfully!");
+        System.out.println("Product1 Added Successfully!");
     }
 
-    // Sell Product
+    // Sell Product1
     public void sellProduct(int productId, int quantity)
             throws ProductNotFoundException,
                    InsufficientStockException {
@@ -84,7 +84,7 @@ class Inventory {
 
                 products[i].quantity -= quantity;
 
-                System.out.println("Product Sold Successfully!");
+                System.out.println("Product1 Sold Successfully!");
                 System.out.println("Sold Quantity: " + quantity);
                 System.out.println("Remaining Stock: " +
                                    products[i].quantity);
@@ -94,12 +94,12 @@ class Inventory {
         }
 
         throw new ProductNotFoundException(
-            "Product ID " + productId + " not found!");
+            "Product1 ID " + productId + " not found!");
     }
 
     // Display Products
     public void displayProducts() {
-        System.out.println("\n----- Product Inventory -----");
+        System.out.println("\n----- Product1 Inventory -----");
         for (int i = 0; i < count; i++) {
             System.out.println(
                 products[i].productId + "  " +
@@ -110,7 +110,7 @@ class Inventory {
     }
 }
 
-// Product Class
+// Product1 Class
 public class Product {
     int productId;
     String productName;
@@ -143,7 +143,7 @@ public class Product {
 
             System.out.println();
 
-            // Selling Product
+            // Selling Product1
             inventory.sellProduct(101, 3);
 
             System.out.println();
